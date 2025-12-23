@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sicilia Kinshasa | Fusion Italienne & Japonaise | River Tower's</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;500;700&family=Quicksand:wght@300;500;700&display=swap');
+        
+        :root {
+            --accent-red: #e63946;
+            --deep-black: #0f0f0f;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+        }
+
+        body { font-family: 'Quicksand', sans-serif; background-color: var(--deep-black); color: #efefef; margin: 0; overflow-x: hidden; }
+        h1, h2, h3, .brand-font { font-family: 'Oswald', sans-serif; text-transform: uppercase; letter-spacing: 2px; }
+        
+        .page-section { display: none; min-height: 100vh; }
+        .active-section { display: block !important; animation: slideUp 0.6s cubic-bezier(0.23, 1, 0.32, 1); }
+        
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .gradient-text {
+            background: linear-gradient(45deg, #e63946, #f1faee);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-active { border-bottom: 2px solid var(--accent-red); color: var(--accent-red); }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 bg-black/90 backdrop-blur-xl border-b border-white/10 px-8 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-3xl font-bold tracking-tighter cursor-pointer" onclick="showPage('home')">SICILIA<span class="text-red-600">.</span></div>
+            <div class="hidden md:flex space-x-12 text-[11px] font-bold uppercase tracking-[0.2em]">
+                <a href="javascript:void(0)" onclick="showPage('home')" class="hover:text-red-500 transition">Accueil</a>
+                <a href="javascript:void(0)" onclick="showPage('menu')" class="hover:text-red-500 transition">Menu Fusion</a>
+                <a href="javascript:void(0)" onclick="showPage('lounge')" class="hover:text-red-500 transition">Lounge & Bar</a>
+                <a href="javascript:void(0)" onclick="showPage('contact')" class="hover:text-red-500 transition">Contact</a>
+            </div>
+            <a href="tel:+243859009009" class="bg-white text-black px-6 py-2 text-[10px] font-bold uppercase tracking-widest hover:bg-red-600 hover:text-white transition">Réserver</a>
+        </div>
+    </nav>
+
+    <div id="home" class="page-section active-section">
+        <section class="relative h-screen flex items-center justify-center">
+            <img src="https://images.pexels.com/photos/1581384/pexels-photo-1581384.jpeg?auto=compress&cs=tinysrgb&w=1600" class="absolute w-full h-full object-cover opacity-50" alt="Sicilia Lounge">
+            <div class="relative z-10 text-center px-6">
+                <h1 class="text-7xl md:text-[120px] leading-none mb-4 font-bold">SICILIA</h1>
+                <p class="text-xl md:text-2xl font-light tracking-[0.3em] uppercase mb-12">Italian Soul <span class="text-red-600 mx-2">•</span> Japanese Art</p>
+                <div class="flex flex-wrap gap-4 justify-center">
+                    <button onclick="showPage('menu')" class="bg-red-600 px-10 py-4 text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-black transition">Explorer le Menu</button>
+                    <button onclick="showPage('contact')" class="border border-white/30 px-10 py-4 text-xs font-bold uppercase tracking-widest hover:bg-white hover:text-black transition">Nous Situer</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-[#0a0a0a] px-8">
+            <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-4">
+                <div class="relative group h-[500px] overflow-hidden rounded-sm">
+                    <img src="https://images.pexels.com/photos/824635/pexels-photo-824635.jpeg?auto=compress&cs=tinysrgb&w=800" class="w-full h-full object-cover transition duration-700 group-hover:scale-110" alt="Pizza">
+                    <div class="absolute inset-0 bg-black/40 p-12 flex flex-col justify-end">
+                        <h3 class="text-3xl font-bold mb-2">Pizzas & Pastas</h3>
+                        <p class="text-gray-300 text-sm italic">Recettes siciliennes authentiques revisitées.</p>
+                    </div>
+                </div>
+                <div class="relative group h-[500px] overflow-hidden rounded-sm">
+                    <img src="https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=800" class="w-full h-full object-cover transition duration-700 group-hover:scale-110" alt="Sushi">
+                    <div class="absolute inset-0 bg-black/40 p-12 flex flex-col justify-end">
+                        <h3 class="text-3xl font-bold mb-2">Sushi & Maki Art</h3>
+                        <p class="text-gray-300 text-sm italic">La précision japonaise rencontre les meilleurs produits.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="menu" class="page-section pt-32 pb-24 px-8 bg-[#0f0f0f]">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-6">
+                <div>
+                    <h2 class="text-6xl font-bold mb-4">La Carte <span class="text-red-600">Fusion</span></h2>
+                    <p class="text-gray-500 uppercase tracking-widest text-xs">Un voyage de Rome à Tokyo</p>
+                </div>
+                <div class="bg-red-600/10 p-4 border border-red-600/20 rounded">
+                    <p class="text-red-500 text-xs font-bold uppercase">Offre Livraison : -20% sur toutes les Pizzas</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-16">
+                <div class="space-y-10">
+                    <h3 class="text-xl font-bold text-red-600 border-b border-white/10 pb-4 tracking-tighter">Italian Classics</h3>
+                    <div class="space-y-6">
+                        <div class="group">
+                            <div class="flex justify-between font-bold mb-1"><span>Pollo Pizza Chicken</span></div>
+                            <p class="text-xs text-gray-500">Poulet mariné, mozzarella fraîche, sauce tomate maison.</p>
+                        </div>
+                        <div class="group">
+                            <div class="flex justify-between font-bold mb-1"><span>Pollo Al Fredo</span></div>
+                            <p class="text-xs text-gray-500">Pâtes crémeuses au poulet grillé et parmesan.</p>
+                        </div>
+                        <div class="group">
+                            <div class="flex justify-between font-bold mb-1"><span>Pasta Arrabiata</span></div>
+                            <p class="text-xs text-gray-500">Piment piquant, ail, basilic et huile d'olive.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-10">
+                    <h3 class="text-xl font-bold text-white border-b border-white/10 pb-4 tracking-tighter">Japanese Art</h3>
+                    <div class="space-y-6">
+                        <div class="group">
+                            <div class="flex justify-between font-bold mb-1"><span>Sushi Maki Signature</span></div>
+                            <p class="text-xs text-gray-500">Saumon frais, avocat, cream cheese et sésame.</p>
+                        </div>
+                        <div class="group">
+                            <div class="flex justify-between font-bold mb-1"><span>Crispy Tempura</span></div>
+                            <p class="text-xs text-gray-500">Crevettes frites croustillantes servies avec sauce soja.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-10">
+                    <h3 class="text-xl font-bold text-gray-400 border-b border-white/10 pb-4 tracking-tighter">Dolce & Coffee</h3>
+                    <div class="space-y-6">
+                        <div class="group">
+                            <div class="flex justify-between font-bold mb-1"><span>Gâteau d'Amour</span></div>
+                            <p class="text-xs text-gray-500">Notre dessert signature pour une fin de repas sucrée.</p>
+                        </div>
+                        <div class="group">
+                            <div class="flex justify-between font-bold mb-1"><span>Crema Catalana</span></div>
+                            <p class="text-xs text-gray-500">Crème onctueuse avec une fine couche de sucre caramélisé.</p>
+                        </div>
+                        <div class="group">
+                            <div class="flex justify-between font-bold mb-1"><span>Cappuccino Sicilia</span></div>
+                            <p class="text-xs text-gray-500">Le café italien dans toute sa splendeur.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="lounge" class="page-section pt-32 pb-24 bg-white text-black">
+        <div class="max-w-6xl mx-auto px-8 grid md:grid-cols-2 gap-20 items-center">
+            <div class="space-y-8">
+                <h2 class="text-6xl font-bold leading-tight">L'Expérience <span class="text-red-600">Lounge</span></h2>
+                <p class="text-gray-600 leading-loose italic">Situé dans les River Tower's, Sicilia offre une atmosphère urbaine chic idéale pour vos cocktails de fin de journée. Profitez de notre terrasse extérieure avec une vue imprenable sur la ville.</p>
+                <div class="grid grid-cols-2 gap-8 pt-8">
+                    <div>
+                        <h4 class="font-bold border-l-4 border-red-600 pl-4 mb-2">Mixologie</h4>
+                        <p class="text-xs text-gray-500">Des cocktails signatures créés par nos experts barmaids.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold border-l-4 border-red-600 pl-4 mb-2">Ambiance</h4>
+                        <p class="text-xs text-gray-500">Dj sets et atmosphère lounge tous les weekends.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <img src="https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=800" class="rounded shadow-2xl" alt="Sicilia Bar">
+                <div class="absolute -top-10 -left-10 w-40 h-40 bg-red-600 -z-10 rounded-full opacity-20 animate-pulse"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="contact" class="page-section pt-32 pb-24 bg-[#0a0a0a]">
+        <div class="max-w-6xl mx-auto px-8 grid md:grid-cols-2 gap-20">
+            <div class="space-y-12">
+                <h2 class="text-6xl font-bold">Contactez <span class="text-red-600">Nous</span></h2>
+                <div class="space-y-8 text-gray-400">
+                    <div class="flex items-start gap-4">
+                        <i class="fa-solid fa-location-dot text-red-600 text-xl mt-1"></i>
+                        <p>River Tower's, 4260 Avenue De La Mission,<br>Gombe, Kinshasa, RDC</p>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fa-solid fa-phone text-red-600 text-xl mt-1"></i>
+                        <p>+243 859 009 009<br>+243 898 800 800</p>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fa-solid fa-clock text-red-600 text-xl mt-1"></i>
+                        <p>Ouvert tous les jours<br>11:30 – 23:30 (Minuit le weekend)</p>
+                    </div>
+                </div>
+                
+                <div class="pt-12 border-t border-white/10">
+                    <h4 class="text-xs uppercase tracking-[0.4em] mb-8 text-gray-500">Suivez l'aventure</h4>
+                    <div class="flex gap-8">
+                        <a href="https://www.instagram.com/sicilia.kin" target="_blank" class="text-3xl hover:text-red-600 transition"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/sicilia.kin" target="_blank" class="text-3xl hover:text-red-600 transition"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" target="_blank" class="text-3xl hover:text-red-600 transition"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="rounded-xl overflow-hidden h-96 border border-white/10 grayscale hover:grayscale-0 transition duration-1000">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3978.508!2d15.308!3d-4.302!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNMKwMTgnMDcuMiJTIDE1wrAxOCcyOC44IkU!5e0!3m2!1sen!2scd!4v1630000000000!5m2!1sen!2scd" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <footer id="dynamic-footer" class="py-24 border-t border-white/5 text-center transition-all duration-500">
+        <div class="text-4xl font-bold tracking-[0.3em] mb-4">SICILIA<span class="text-red-600">.</span></div>
+        <p class="text-[10px] text-gray-600 uppercase tracking-[0.5em]">River Tower's • Kinshasa • Lifestyle Gastronomy</p>
+    </footer>
+
+    <script>
+        function showPage(pageId) {
+            const sections = document.querySelectorAll('.page-section');
+            sections.forEach(s => {
+                s.style.display = 'none';
+                s.classList.remove('active-section');
+            });
+
+            const target = document.getElementById(pageId);
+            if(target) {
+                target.style.display = 'block';
+                setTimeout(() => { target.classList.add('active-section'); }, 10);
+            }
+            
+            const footer = document.getElementById('dynamic-footer');
+            const nav = document.querySelector('nav');
+            
+            if(pageId === 'lounge') {
+                footer.style.backgroundColor = 'white';
+                footer.style.color = 'black';
+                nav.style.backgroundColor = 'rgba(255,255,255,0.9)';
+                nav.style.color = 'black';
+            } else {
+                footer.style.backgroundColor = '#0f0f0f';
+                footer.style.color = '#efefef';
+                nav.style.backgroundColor = 'rgba(0,0,0,0.9)';
+                nav.style.color = 'white';
+            }
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        window.onload = function() { showPage('home'); };
+    </script>
+</body>
+</html>
